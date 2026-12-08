@@ -398,9 +398,9 @@ class FBCNet(nn.Module):
         self,
         num_classes=1,
         hidden_dim=96,
-        use_bssf=False,
+        use_bssf=True,
         use_stnr=True,
-        use_crc=False,
+        use_crc=True,
         pretrained=None,
     ):
         super().__init__()
